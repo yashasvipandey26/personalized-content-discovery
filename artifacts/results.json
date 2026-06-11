@@ -1,0 +1,26 @@
+{
+  "mode": "synthetic_demo",
+  "split": "Per-user temporal holdout: latest 2 ratings",
+  "relevance": "actual rating >= 3.5",
+  "eda": {
+    "ratings": 9433,
+    "users": 300,
+    "movies": 180,
+    "density_pct": 17.469,
+    "sparsity_pct": 82.531,
+    "mean_rating": 3.322,
+    "median_user_ratings": 31,
+    "top_10_movie_share_pct": 30.91
+  },
+  "models": {
+    "Bias baseline": {
+      "rmse": 0.7001,
+      "map_at_10": 0.0283
+    },
+    "Truncated SVD": {
+      "rmse": 0.7366,
+      "map_at_10": 0.0871
+    }
+  },
+  "best_ranking_model": "Truncated SVD"
+}
